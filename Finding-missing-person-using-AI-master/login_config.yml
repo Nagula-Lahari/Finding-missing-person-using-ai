@@ -1,0 +1,30 @@
+cookie:
+  expiry_days: 1
+  key: random_signature_key
+  name: random_cookie_name
+credentials:
+  usernames:
+    gagan:
+      area: Sector 128
+      city: Noida
+      email: gaganmanku96@gmail.com
+      name: Gagandeep Singh
+      password: $2b$12$ByZbwxrcvCXVLQO4zjI95OteXToaBiwWDqujsHiKfeGzionz0VqAG
+      role: Admin
+    nagula-lahari:
+      area: nampally
+      city: hyderabad
+      email: nagulalahari9@gmail.com
+      name: Nagula LAhari
+      password: $2b$12$cWzpbinwgO4pjdi69Bm3Ze1/ihoCneQbRXL2zrRnG1ZLviAUdMfbe
+      role: User
+    pandu:
+      area: nampally
+      city: hyderabad
+      email: nagulalahari9@gmail.com
+      name: pandu
+      password: $2b$12$Z7eAaBSuMJPDsVu2.0MON.fZNUggrzeqn0.Y57l2cGDdvjNOIdgVe
+      role: User
+preauthorized:
+  emails:
+  - gaganmanku96@gmail.com
